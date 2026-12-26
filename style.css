@@ -1,0 +1,115 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* HEADER */
+
+header{
+    background:#008080;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:55px;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:#006666;
+    padding:18px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* HERO SECTION */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:white;
+}
+
+.hero h2{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:25px;
+}
+
+.hero button{
+    background:#008080;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* SECTIONS */
+
+section{
+    padding:40px;
+}
+
+/* MEDICINE CARDS */
+
+.card{
+    background:white;
+    padding:25px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* ORDER FORM */
+
+.order-section{
+    background:white;
+    margin:40px;
+    padding:40px;
+    border-radius:10px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+input,
+textarea{
+    padding:15px;
+    font-size:16px;
+}
+
+form button{
+    background:#008080;
+    color:white;
+    border:none;
+    padding:15px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background:#008080;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
